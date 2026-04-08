@@ -1,0 +1,208 @@
+/* 写公共的样式，比如网页的头部和底部*/
+/* 版心：宽度和水平居中 */
+.w {
+  width: 1240px;
+  margin: 0 auto;
+}
+/* 1. 网页的头部 */
+/* 1.1 快捷导航部分 */
+.shortcut {
+  height: 52px;
+  background-color: #333;
+}
+
+/* 给li的父盒子加上flex布局 就能实现水平居中 */
+.shortcut ul {
+  height: 52px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.shortcut li a {
+  color: #fff;
+}
+
+/* 鼠标悬停时 改变字体颜色为 #5EB69C  */
+.shortcut li a:hover {
+  color: #5EB69C;
+}
+
+.shortcut li i {
+  font-size: 18px;
+  margin-right: 4px;
+}
+
+.shortcut .line {
+  width: 1px;
+  height: 12px;
+  background-color: #999;
+  /* 左右间隔 */
+  margin: 0 15px;
+}
+/* 修改第一个li里面的a的字体颜色为 #5EB69C  */
+.shortcut li:first-child a {
+  color: #5EB69C;
+}
+
+/* 1.2 header部分制作 */
+.header {
+  /* display:flex 是分行布局 */
+  display: flex;
+  /* 两端对齐 */
+  justify-content: space-between;
+  /* 垂直居中 */
+  align-items: center;
+  height: 132px;
+  /* background-color: #999; */
+}
+
+.header .logo {
+  width: 200px;
+  height: 88px;
+  background-color: #fff;
+}
+/* 实现h1和a与父盒子一样大后就可以填充背景图片 */
+.header .logo h1 {
+  width: 100%;
+  height: 100%;
+}
+.header .logo a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  /* ../表示上一级目录 */
+  background: url(../images/logo.png) no-repeat;
+  /* logo部分主要包含图片和名字，名字存在作用是为了让搜索引擎收录，但是我们不需要显示文字 */
+  /* 所以我们采用首行缩进text-indent 移出盒子后，用overflow:hidden 隐藏文字 */
+  text-indent: -9999px;
+  overflow: hidden;
+}
+
+.header .nav {
+  display: flex;
+  gap: 48px;
+}
+
+.nav li a {
+  display: block;
+  height: 40px;
+  line-height: 40px;
+
+}
+
+.nav li a:hover {
+  color: #5EB69C;
+  /* 下边框 */
+  border-bottom: 2px solid #5EB69C;
+}
+
+.search input {
+  width: 170px;
+  height: 40px;
+  border: 2px solid #f4f4f4;
+  padding-left: 28px;
+}
+
+.search input::placeholder {
+  font-size: 16px;
+  color: #ccc;
+}
+
+.car i {
+  font-size: 40px;
+  margin-right: 15px;
+}
+/* 2. 网页的底部 */
+.footer {
+  height: 580px;
+  background-color: #f5f5f5;
+}
+
+.slogan {
+  height: 178px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.slogan ul {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  /* 要ul里面的li也垂直居中时，只加align-items:center没有用，还需要把ul的高度改成父盒子的高度 */
+  height: 178px;
+ }
+
+ .slogan ul li {
+  display: flex;
+  /* 沿着交叉轴水平居中 */
+  align-items: center;
+}
+ .slogan ul li h5 {
+  width: 58px;
+  height: 58px;
+  /* background-color: #5EB69C; */
+  background: url(../images/sprite.png) no-repeat;
+ }
+
+ .slogan ul li p {
+  font-size: 28px;
+  margin-left: 20px;
+ }
+
+ .slogan ul li .two {
+  background-position: 0 -58px;
+ }
+ .slogan ul li .three {
+  background-position: 0 -116px;
+ }
+ .slogan ul li .four {
+  background-position: 0 -174px;
+ }
+
+ /* 服务模块 */
+ .service {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 60px;
+ }
+ .service-left{
+  display: flex;
+  gap: 84px;
+ }
+ .service-left dt {
+  font-size: 18px;
+  margin-bottom: 30px;
+ }
+ .service-left dd a {
+  color: #969696;
+ }
+  .service-left dd a i {
+    color: #5EB69C;
+    margin-left: 10px;
+
+  }
+ .service-left dd{
+  margin-bottom: 10px;
+ }
+ .service-right ul {
+  display: flex;
+  text-align: center;
+ }
+ .service-right ul li {
+  margin-left: 55px;
+  color: #969696;
+ }
+  .service-right ul li p {
+    margin-top: 10px;
+  }
+   .copyright {
+    margin-top: 100px;
+    text-align: center;
+    line-height: 30px;
+    color: #a1a1a1;
+   }
+   .copyright a {
+    color: #a1a1a1;
+   }
+
+
